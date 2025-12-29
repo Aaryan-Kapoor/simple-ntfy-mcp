@@ -1,0 +1,42 @@
+{
+  "name": "simple-ntfy-mcp",
+  "version": "1.0.1",
+  "description": "Simple ntfy MCP server for sending push notifications via ntfy.sh - works with npx",
+  "type": "module",
+  "bin": {
+    "simple-ntfy-mcp": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "ntfy",
+    "notifications",
+    "model-context-protocol",
+    "claude",
+    "ai",
+    "push-notifications"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aaryan-Kapoor/simple-ntfy-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Aaryan-Kapoor/simple-ntfy-mcp/issues"
+  },
+  "homepage": "https://github.com/Aaryan-Kapoor/simple-ntfy-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

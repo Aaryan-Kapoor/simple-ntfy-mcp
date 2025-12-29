@@ -1,0 +1,16 @@
+# Test files
+verify_server.js
+
+# Archive
+*.tar.gz
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log

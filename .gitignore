@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+*.tar.gz
+
+# Test files
+verify_server.js
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
